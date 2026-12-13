@@ -54,6 +54,9 @@ I mainly work with **Node.js, TypeScript, databases, Redis, and modern web techn
 * Gemini
 * DeepSeek
 * Ollama
+* Codex
+* GitHub Copilot
+* Claude Code
 * Puppeteer
 * Playwright
 
